@@ -1,0 +1,12 @@
+{
+  "name": "zoha-law-associates",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Zoha Law Associates — protected firm website (admin/password login)",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
